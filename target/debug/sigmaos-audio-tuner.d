@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-audio-tuner/target/debug/sigmaos-audio-tuner: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-audio-tuner/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-audio-tuner/src/main.rs
