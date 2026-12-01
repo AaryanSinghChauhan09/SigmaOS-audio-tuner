@@ -30,7 +30,7 @@ FS = 48000
 # package the script's own directory is read-only.
 CACHE = os.path.join(
     os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")),
-    "omarchy-audio-tuner")
+    "sigmaos-audio-tuner")
 FREQ_LIST = os.path.join(CACHE, "dense-freqs.txt")
 
 

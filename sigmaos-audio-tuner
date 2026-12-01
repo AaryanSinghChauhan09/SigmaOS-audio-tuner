@@ -8,7 +8,7 @@ root="$(cd -- "$(dirname -- "$(readlink -f "$0")")" && pwd)"
 
 usage() {
   cat <<'USAGE'
-Usage: omarchy-audio-tuner <command> [args...]
+Usage: sigmaos-audio-tuner <command> [args...]
 
   probe [out.wav]              Generate the multitone probe (once, before measuring)
   capture <sink> <out.wav>     Play the probe into a sink and record the result
@@ -29,7 +29,7 @@ command="${1:-}"
 [[ -n $command ]] && shift
 
 case "$command" in
-  probe) exec "$root/measure/multitone.py" gen "${1:-${XDG_CACHE_HOME:-$HOME/.cache}/omarchy-audio-tuner/dense.wav}" ;;
+  probe) exec "$root/measure/multitone.py" gen "${1:-${XDG_CACHE_HOME:-$HOME/.cache}/sigmaos-audio-tuner/dense.wav}" ;;
   capture) exec "$root/measure/capture.sh" "$@" ;;
   analyse | analyze) exec "$root/measure/analyse-dense.py" "$@" ;;
   delta) exec "$root/measure/response-delta.py" "$@" ;;

@@ -38,16 +38,16 @@ add() {
   trims+=("$4")
 }
 
-present omarchy_speaker_tuning && add omarchy_speaker_tuning - "tuned" 0
+present sigmaos_speaker_tuning && add sigmaos_speaker_tuning - "tuned" 0
 # Extra candidates appear while authoring a tuning; see docs/AUDIO-TUNING.md.
-for sink in $(pactl list sinks short | awk '$2 ~ /^omarchy_tuning_/ {print $2}'); do
-  add "$sink" - "${sink#omarchy_tuning_}" 0
+for sink in $(pactl list sinks short | awk '$2 ~ /^sigmaos_tuning_/ {print $2}'); do
+  add "$sink" - "${sink#sigmaos_tuning_}" 0
 done
 # EasyEffects moves any stream that follows the default sink to its own sink, so
 # while it runs a stream cannot be parked on a filter-chain tuning at all: it is
 # grabbed straight back. Stop it for the session and restore it on exit. Streams
 # with an explicit target are not stolen, which is why the calibrated
-# omarchy-audio-tuning-compare can include EasyEffects as a candidate and this
+# sigmaos-audio-tuning-compare can include EasyEffects as a candidate and this
 # tool cannot.
 ee_stopped=0
 if ((${#sinks[@]})) && systemctl --user is-active --quiet easyeffects.service 2>/dev/null; then
@@ -62,7 +62,7 @@ fi
 add "$hw" - "raw (untreated)" "$raw_trim"
 
 ((${#sinks[@]} > 1)) || {
-  echo "Fewer than two candidates available. Run 'omarchy audio tuning apply' first." >&2
+  echo "Fewer than two candidates available. Run 'sigmaos audio tuning apply' first." >&2
   exit 1
 }
 

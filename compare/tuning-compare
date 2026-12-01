@@ -4,7 +4,7 @@ set -euo pipefail
 
 # Level-matched A/B between speaker tuning candidates.
 #
-#   omarchy-audio-tuning-compare [--start SEC] [--length SEC] TRACK
+#   sigmaos-audio-tuning-compare [--start SEC] [--length SEC] TRACK
 #
 # One player per candidate is not used; instead a single player is moved to a
 # fresh sink per candidate, because loudness is the dominant bias in any
@@ -17,7 +17,7 @@ set -euo pipefail
 
 hw="$(pactl list sinks short |
   awk '$2 ~ /^alsa_output\..*sof_sdw.*HiFi__Speaker__sink$/ {print $2; exit}')"
-state_dir="${XDG_STATE_HOME:-$HOME/.local/state}/omarchy-audio-tuning"
+state_dir="${XDG_STATE_HOME:-$HOME/.local/state}/sigmaos-audio-tuning"
 
 start=0
 length=30
@@ -42,7 +42,7 @@ while (($#)); do
 done
 
 [[ -n ${track:-} && -e ${track:-} ]] || {
-  printf 'Usage: omarchy-audio-tuning-compare [--start SEC] [--length SEC] TRACK\n' >&2
+  printf 'Usage: sigmaos-audio-tuning-compare [--start SEC] [--length SEC] TRACK\n' >&2
   exit 2
 }
 [[ -n $hw ]] || {
@@ -54,7 +54,7 @@ done
 # is running, plus the untreated hardware path as a control.
 mapfile -t candidates < <(
   pactl list sinks short | awk '{print $2}' |
-    grep -E '^(omarchy_speaker_tuning$|omarchy_tuning_|easyeffects_sink$)' || true
+    grep -E '^(sigmaos_speaker_tuning$|sigmaos_tuning_|easyeffects_sink$)' || true
 )
 # The untreated path is only offered when EasyEffects is not running, because
 # EasyEffects moves any stream aimed at the speaker sink to itself, so the raw
@@ -71,9 +71,9 @@ fi
 label_for() {
   case "$1" in
     "$hw") printf 'raw (untreated)\n' ;;
-    omarchy_speaker_tuning) printf 'tuned (shipped)\n' ;;
+    sigmaos_speaker_tuning) printf 'tuned (shipped)\n' ;;
     easyeffects_sink) printf 'EasyEffects\n' ;;
-    *) printf '%s\n' "${1#omarchy_tuning_}" ;;
+    *) printf '%s\n' "${1#sigmaos_tuning_}" ;;
   esac
 }
 

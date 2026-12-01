@@ -4,7 +4,7 @@
   ./fit/fit-eq.py target.txt 10 > fit.txt
   ./generate/gen-filter-chain.py fit.txt > filter-chain.conf
 
-Copy the result into Omarchy as
+Copy the result into SigmaOS as
 default/audio/tunings/<vendor>-<model>/filter-chain.conf and add a tuning.conf
 beside it.
 
@@ -29,7 +29,7 @@ LABELS = {
     "highshelf": "bq_highshelf",
 }
 
-SINK = "omarchy_speaker_tuning"
+SINK = "sigmaos_speaker_tuning"
 
 
 def parse(path):
@@ -82,7 +82,7 @@ def main():
 #
 # {len(sections)} biquads per channel followed by a lookahead limiter. Record the
 # measurements that justify these values in tuning.conf; see the
-# omarchy-audio-tuner README for what a tuning has to report.
+# sigmaos-audio-tuner README for what a tuning has to report.
 
 context.modules = [
   {{ name = libpipewire-module-filter-chain

@@ -15,7 +15,7 @@ set -euo pipefail
 here="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 # The probe is generated, so it lives in a writable cache dir rather than beside
 # the script, which is read-only once this is installed as a package.
-cache="${XDG_CACHE_HOME:-$HOME/.cache}/omarchy-audio-tuner"
+cache="${XDG_CACHE_HOME:-$HOME/.cache}/sigmaos-audio-tuner"
 probe="$cache/dense.wav"
 source_name=""
 seconds=2
