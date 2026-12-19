@@ -1,6 +1,6 @@
 ---
 name: sigmaos-audio-tuner-maintenance
-description: Maintain SigmaOS-audio-tuner (sigmaos): Maintain SigmaOS-audio-tuner implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-audio-tuner (sigmaos): Maintain SigmaOS-audio-tuner implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-audio-tuner Maintenance & Parity Skill
