@@ -1,5 +1,6 @@
 [component]
 name = "audio-tuner"
+description = "SigmaOS audio tuner - audio equalizer and preset management"
 id = "sigmaos-audio-tuner"
 kind = "component"
 license = "GPL-3.0-or-later"
