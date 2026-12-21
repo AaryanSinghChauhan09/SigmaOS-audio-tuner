@@ -9,3 +9,6 @@ license = "GPL-3.0-or-later"
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[maturity]
+status = "implemented"
