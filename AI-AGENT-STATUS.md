@@ -9,9 +9,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Component:** SigmaOS-audio-tuner
 - **Description:** SigmaOS audio tuner - audio equalizer and preset management
 - **Implementation:** Rust — 2 source file(s), ~465 LOC + 3 shell script(s), ~245 LOC + shell tool(s): `sigmaos-audio-tuner`
-- **Language:** rust · **Maturity:** unknown
+- **Language:** rust · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
+- **Last commit:** docs(skill): sync skills/ mirror with filled .agents status (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
@@ -22,6 +22,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
 - **Depends on:** —
+
+## What's next
+
+- **Declared maturity:** `implemented`
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
