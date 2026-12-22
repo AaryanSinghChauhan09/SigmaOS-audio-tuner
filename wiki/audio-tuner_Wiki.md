@@ -8,7 +8,7 @@ SigmaOS-audio-tuner is a SigmaOS component. **Kind:** component · **Category:**
 
 **Provides:** (none declared)
 
-**Depends on:** (none)
+**Depends on:** `SigmaOS-system`
 
 **License:** GPL-3.0-or-later · **Maturity:** Implemented
 
