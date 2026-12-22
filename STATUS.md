@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Audio device tuner (EQ, profiles)
+- **Description:** SigmaOS audio tuner - audio equalizer and preset management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `audio-tuner` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
