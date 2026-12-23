@@ -1,5 +1,5 @@
 [component]
-name = "audio-tuner"
+name = "SigmaOS-audio-tuner"
 description = "SigmaOS audio tuner - audio equalizer and preset management"
 id = "sigmaos-audio-tuner"
 kind = "component"
