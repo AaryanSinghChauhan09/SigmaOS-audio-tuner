@@ -3,6 +3,7 @@ name = "SigmaOS-audio-tuner"
 description = "SigmaOS audio tuner - audio equalizer and preset management"
 id = "sigmaos-audio-tuner"
 kind = "component"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [component.metadata]
@@ -16,3 +17,4 @@ depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Implemented"
+test_evidence = "component-ci workflow runs fmt/clippy/build/test"
