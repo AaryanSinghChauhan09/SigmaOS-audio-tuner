@@ -2,9 +2,9 @@
 
 - **Description:** SigmaOS audio tuner - audio equalizer and preset management
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~465 non-empty LOC + shell tool(s): `sigmaos-audio-tuner`
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Depends on:** `SigmaOS-system`
 
 ## CLI
