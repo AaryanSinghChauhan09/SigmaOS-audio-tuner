@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-audio-tuner"
-description = "SigmaOS audio tuner - audio equalizer and preset management"
+description = "Audio tuner - audio equalizer and preset management"
 id = "sigmaos-audio-tuner"
 kind = "component"
 language = "rust"

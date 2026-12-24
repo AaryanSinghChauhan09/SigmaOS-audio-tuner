@@ -1,6 +1,6 @@
 # SigmaOS-audio-tuner Component Wiki
 
-SigmaOS audio tuner - audio equalizer and preset management
+Audio tuner - audio equalizer and preset management
 
 ## Overview
 

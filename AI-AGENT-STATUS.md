@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-audio-tuner
-- **Description:** SigmaOS audio tuner - audio equalizer and preset management
+- **Description:** Audio tuner - audio equalizer and preset management
 - **Implementation:** Rust — 2 source file(s), ~465 LOC + 3 shell script(s), ~245 LOC + shell tool(s): `sigmaos-audio-tuner`
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
