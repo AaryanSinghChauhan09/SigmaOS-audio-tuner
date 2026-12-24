@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~465 LOC + 3 shell script(s), ~245 LOC + shell tool(s): `sigmaos-audio-tuner`
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): sync contract fields, test evidence, language (2026-12-23)
+- **Last commit:** docs: sync component descriptions and repository metadata (2026-12-24)
 - **Working tree:** clean
 
 ## Connection status
